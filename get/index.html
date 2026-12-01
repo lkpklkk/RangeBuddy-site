@@ -11,11 +11,9 @@
 <link rel="icon" href="../assets/rangebuddy-icon-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <script>
-  // Where the QR code on shared videos leads. Empty: show this page ("coming soon").
-  // Set it to the App Store link at launch (or a TestFlight link before), e.g.
-  // "https://apps.apple.com/app/id0000000000?pt=PROVIDER&ct=badge".
+  // Where the QR code on shared videos leads: the App Store page. Empty: show this page.
   // Query parameters on this page's URL (for example ?ct=badge) are passed through.
-  var TARGET = "";
+  var TARGET = "https://apps.apple.com/ca/app/rangebuddy-golf-practice-cam/id6836084351?itscg=30200&itsct=apps_box_link&mttnsubad=6836084351";
   if (TARGET) {
     var target = new URL(TARGET);
     new URLSearchParams(location.search).forEach(function (value, key) {
@@ -43,17 +41,17 @@
     <p class="lede">Clip each swing &amp; trace each shot.</p>
     <p><span class="badge">Free to download, no account</span></p>
 
-    <section aria-labelledby="soon-heading">
-      <h2 class="visually-hidden" id="soon-heading">Availability</h2>
+    <section aria-labelledby="get-heading">
+      <h2 class="visually-hidden" id="get-heading">Availability</h2>
       <div class="group">
         <div class="hero">
           <img src="../assets/rangebuddy-icon-mark.svg" alt="">
           <div>
-            <h3>Coming soon to the App Store</h3>
+            <h3>On the App Store</h3>
             <p>RangeBuddy is your range partner for practising alone: it films and sorts every swing on its own.</p>
           </div>
         </div>
-        <div class="actions"><a class="button" href="mailto:keplee99@gmail.com?subject=Tell%20me%20when%20RangeBuddy%20launches">Tell me when it’s out</a></div>
+        <div class="actions"><a class="button" href="https://apps.apple.com/ca/app/rangebuddy-golf-practice-cam/id6836084351?itscg=30200&amp;itsct=apps_box_link&amp;mttnsubad=6836084351">Get it on the App Store</a></div>
       </div>
     </section>
   </main>

@@ -9,7 +9,7 @@ Static pages for RangeBuddy, hosted on GitHub Pages. No build step: the repo roo
 | `/support/` | App Store Connect support URL |
 | `/livetracer/` | LiveTracer support URL |
 | `/livetracer/privacy/` | LiveTracer privacy policy URL (camera, microphone, motion, location, add to Photos) |
-| `/get/` | Where the QR code on shared videos leads; forwards to the App Store once `TARGET` is set |
+| `/get/` | Where the QR code on shared videos leads; forwards to the App Store (`TARGET`) |
 
 ## Publish on GitHub Pages
 
@@ -26,10 +26,9 @@ working.
 - The support address (`keplee99@gmail.com`) appears in every page;
   change them together.
 - Check the "Last updated" date on the privacy page.
-- `get/index.html`: leave `TARGET` empty until there is somewhere to send people; the page then
-  shows "Coming soon". Set it to the App Store link at launch (with App Store Connect campaign
-  parameters such as `pt` and `ct=badge` to count installs from shared clips). Query parameters
-  on the `/get/` URL are passed through to the target.
+- `get/index.html`: `TARGET` is the App Store link; the page forwards there, and shows an App Store
+  button if scripts are off. Query parameters on the `/get/` URL (such as `ct=badge`) are passed
+  through to the target.
 - In the app, `UIConfiguration.shareCard.badgeLink` should point at this site's `/get/` URL, and
   `badgeLine` should change with it.
 - Re-check the privacy page whenever the app adds a permission, network access or in-app
